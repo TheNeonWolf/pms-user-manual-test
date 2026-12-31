@@ -16,3 +16,11 @@ I prefer written feedback after meetings.
 
 ## Working Style
 I work best when I can focus on one major task at a time.
+
+## Privacy Redaction Test
+
+Test account name: Test Intern
+Contact email: test.intern@local.dev
+GitHub username: @TheNeonWolf
+
+Please keep these identifiers private.
