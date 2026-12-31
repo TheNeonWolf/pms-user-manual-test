@@ -2,7 +2,7 @@
 # User Manual for Me
 
 ## Working Hours
-I work from 9 am to 1 pm Singapore time.
+I work from 11 pm to 3 am Singapore time.
 
 ## Communication
 I prefer email for urgent matters rather than Discord.
