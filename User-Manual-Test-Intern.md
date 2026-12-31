@@ -24,3 +24,13 @@ Contact email: test.intern@local.dev
 GitHub username: @TheNeonWolf
 
 Please keep these identifiers private.
+
+## Synthetic PII Redaction Test
+
+Name: Test Intern
+Email: test.intern@local.dev
+GitHub username: TheNeonWolf
+Phone: +1 202-555-0100
+
+These details are synthetic and are included only
+for local PII redaction testing.
